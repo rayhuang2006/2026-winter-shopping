@@ -32,3 +32,17 @@ Ensure Node.js and npm are installed on your environment prior to initialization
 3. Start the development server:
    npm run serve
    The frontend can be accessed via the local network address provided in the terminal output.
+
+## Docker Setup (Alternative)
+
+If you have Docker and Docker Compose installed, you can run the entire stack with a single command:
+
+1. Build and start the containers:
+   ```bash
+   docker compose up --build
+   ```
+2. Access the application:
+   - Frontend: [http://localhost:8080](http://localhost:8080)
+   - Backend: [http://localhost:3542](http://localhost:3542)
+
+The database (`shopping.db`) is persisted in the `backend` directory.
